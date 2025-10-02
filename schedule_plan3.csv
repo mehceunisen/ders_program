@@ -1,0 +1,8 @@
+Slot,Mon,Tue,Wed,Thu,Fri
+0,Art (T07_Grace),History (T03_Carol),Math (T01_Alice),Social Studies (T10_Judy),
+1,Art (T07_Grace),History (T03_Carol),Math (T01_Alice),Social Studies (T10_Judy),
+2,Chemistry (T02_Bob),Math (T01_Alice),PE (T05_Eve),Math (T01_Alice),
+3,Chemistry (T02_Bob),Math (T01_Alice),PE (T05_Eve),,
+4,Economics (T04_Dan),Music (T12_Laura),Physics (T03_Carol),,
+5,Economics (T04_Dan),Music (T12_Laura),Physics (T03_Carol),,
+6,Biology (T02_Bob),Physics (T01_Alice),Social Studies (T19_Steve),,

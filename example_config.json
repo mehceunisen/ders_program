@@ -1,0 +1,60 @@
+{
+  "days": ["Mon", "Tue", "Wed", "Thu", "Fri"],
+  "slots_per_day": 7,
+  "lectures": [
+    { "name": "Math", "hours_per_week": 7 },
+    { "name": "Physics", "hours_per_week": 5 },
+    { "name": "Chemistry", "hours_per_week": 5 },
+    { "name": "Biology", "hours_per_week": 5 },
+    { "name": "History", "hours_per_week": 2 },
+    { "name": "PE", "hours_per_week": 2 },
+    { "name": "Music", "hours_per_week": 2 },
+    { "name": "Art", "hours_per_week": 2 },
+    { "name": "Social Studies", "hours_per_week": 3 },
+    { "name": "Economics", "hours_per_week": 2 }
+  ],
+  "teachers": [
+    { "name": "T01_Alice",   "can_teach": ["Math"],             "unavailable": { "Mon": [0], "Wed": [3,4] }, "min_sessions": 1, "max_mandatory_hours": 7 },
+    { "name": "T02_Bob",     "can_teach": ["Chemistry"],        "unavailable": { "Tue": [1,2], "Fri": [5,6] }, "min_sessions": 1, "max_mandatory_hours": 8 },
+    { "name": "T03_Carol",   "can_teach": ["History"],          "unavailable": { "Thu": [0,1], "Mon": [6] }, "min_sessions": 1, "max_mandatory_hours": 6 },
+    { "name": "T04_Dan",     "can_teach": ["Economics"],        "unavailable": { }, "min_sessions": 0, "max_mandatory_hours": 4 },
+    { "name": "T05_Eve",     "can_teach": ["PE"],               "unavailable": { "Wed": [0,1] }, "min_sessions": 0, "max_mandatory_hours": 4 },
+    { "name": "T06_Frank",   "can_teach": ["Physics"],          "unavailable": { }, "min_sessions": 0, "max_mandatory_hours": 8 },
+    { "name": "T07_Grace",   "can_teach": ["Art"],              "unavailable": { "Fri": [0] }, "min_sessions": 0, "max_mandatory_hours": 4 },
+    { "name": "T08_Henry",   "can_teach": ["Math"],             "unavailable": { "Tue": [3] }, "min_sessions": 0, "max_mandatory_hours": 8 },
+    { "name": "T09_Ivy",     "can_teach": ["Chemistry"],        "unavailable": { }, "min_sessions": 0, "max_mandatory_hours": 6 },
+    { "name": "T10_Judy",    "can_teach": ["Social Studies"],   "unavailable": { "Mon": [2] }, "min_sessions": 0, "max_mandatory_hours": 6 },
+    { "name": "T11_Kevin",   "can_teach": ["Math"],             "unavailable": { }, "min_sessions": 0, "max_mandatory_hours": 8 },
+    { "name": "T12_Laura",   "can_teach": ["Music"],            "unavailable": { }, "min_sessions": 0, "max_mandatory_hours": 4 },
+    { "name": "T13_Mike",    "can_teach": ["PE"],               "unavailable": { }, "min_sessions": 0, "max_mandatory_hours": 4 },
+    { "name": "T14_Nina",    "can_teach": ["Art"],              "unavailable": { "Thu": [5,6] }, "min_sessions": 0, "max_mandatory_hours": 4 },
+    { "name": "T15_Oscar",   "can_teach": ["Economics"],        "unavailable": { }, "min_sessions": 0, "max_mandatory_hours": 4 },
+    { "name": "T16_Paula",   "can_teach": ["Biology"],          "unavailable": { }, "min_sessions": 0, "max_mandatory_hours": 8 },
+    { "name": "T17_Quinn",   "can_teach": ["Music"],            "unavailable": { "Tue": [0] }, "min_sessions": 0, "max_mandatory_hours": 4 },
+    { "name": "T18_Ruth",    "can_teach": ["Physics"],          "unavailable": { }, "min_sessions": 0, "max_mandatory_hours": 6 },
+    { "name": "T19_Steve",   "can_teach": ["Social Studies"],   "unavailable": { }, "min_sessions": 0, "max_mandatory_hours": 6 },
+    { "name": "T20_Tina",    "can_teach": ["Math"],             "unavailable": { "Fri": [6] }, "min_sessions": 0, "max_mandatory_hours": 8 }
+  ],
+  "shortage_overrides": {
+    "Physics": [],
+    "Chemistry": [],
+    "Math": [],
+    "Social Studies": [],
+    "Economics": [],
+    "Biology": []
+  },
+  "preferred_teachers": {
+    "Math": "T01_Alice",
+    "Physics": "T06_Frank",
+    "Chemistry": "T02_Bob",
+    "Biology": "T16_Paula",
+    "History": "T03_Carol",
+    "PE": "T05_Eve",
+    "Music": "T12_Laura",
+    "Art": "T07_Grace",
+    "Social Studies": "T10_Judy",
+    "Economics": "T04_Dan"
+  }
+}
+
+
